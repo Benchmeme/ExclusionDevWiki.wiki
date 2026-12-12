@@ -3,9 +3,9 @@
 
 ## A player's stats
 Deaths »
-Variable `{stats::season1::deaths::%player's uuid%}`
-Function to retrieve it (returns an integer) `getPlayersDeathStats(player)`
-Function in code:
+Variable `{stats::season1::deaths::%player's uuid%}` <br>
+Function to retrieve it (returns an integer) `getPlayersDeathStats(player)` <br>
+Function in code: <br>
 ```
 command /deaths [<player>]:
     trigger:
