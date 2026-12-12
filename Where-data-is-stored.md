@@ -2,7 +2,7 @@
 
 
 ## A player's stats
-Deaths »
+Deaths » <br>
 Variable `{stats::season1::deaths::%player's uuid%}` <br>
 Function to retrieve it (returns an integer) `getPlayersDeathStats(player)` <br>
 Function in code: <br>
